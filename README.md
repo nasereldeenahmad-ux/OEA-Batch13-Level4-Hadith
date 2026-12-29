@@ -1,4 +1,3 @@
-# OEA-Batch13-Level4-Hadith
 <div dir="rtl" align="center">
 
 <img src="./logo.png" alt="شعار أكاديمية التعليم المفتوح" width="250"/>
@@ -11,9 +10,11 @@
 
 </div>
 
+---
+
 <div dir="rtl" align="right">
 
-*(أبقِ هنا فهرس المقررات الدراسية ورسالة المشروع كما هي تماماً دون تغيير)*
+### 🗂 مقرر الحديث النبوي (2)
 
-</div>
 * ✅ **01. الحديث (2):** [مجلد Drive](https://drive.google.com/drive/folders/1vNzQhnY0-NBT_ui07eRMAxeueAjxKjY_?usp=sharing)
+</div>
