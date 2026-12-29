@@ -10,5 +10,5 @@
 
 <div dir="rtl" align="right">
   <h3>🗂 مقرر الحديث النبوي (2)</h3>
-  <p>✅ <b>01. الحديث (2):</b> <a href="ضع_رابط_مجلد_الحديث_هنا">اضغط هنا لفتح مجلد المادة الشامل (Drive)</a></p>
+  <p>✅ <b>01. الحديث (2):</b> <a href="* ✅ **01. الحديث (2):** [مجلد Drive](https://drive.google.com/drive/folders/1vNzQhnY0-NBT_ui07eRMAxeueAjxKjY_?usp=sharing)">اضغط هنا لفتح مجلد المادة الشامل (Drive)</a></p>
 </div>
